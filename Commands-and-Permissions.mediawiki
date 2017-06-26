@@ -1,5 +1,3 @@
-# Commands
-
 commands:
    smeltery:
       description: Give yourself Smeltery Alloys!
@@ -7,7 +5,7 @@ commands:
       permission: smeltery.command
       permission-message: You don't have permission to use this
 
-# Permissions
+
 
 permissions: 
    smeltery.command: # Allows players to give themselves smeltery Alloys. Highly recommend keeping this OP only.
