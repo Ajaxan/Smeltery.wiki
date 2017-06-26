@@ -16,7 +16,7 @@ An example would be if a player got the smelting time correct, and also the mate
 ### Language
 This section allows you to change the phrases that a player will receive upon performing certain actions. Unlike some plugins I don't provide language files, instead, I let you configure it to your liking! Also, as I add more updates and more phrases to the plugin, make sure to keep an eye out for them in the updates section. I'll make sure to post any new phrases that need to be added to the updates page.
 
-****phrases:****
+****phrases/Phrases:****
 * FillCauldron: "Fill up the Cauldron first to use it to cool metal."
 * FailedRecipe: "The mixture turns to dust in the cauldron."
 * SuccessfulRecipe: "The metal hardens and cools."
@@ -47,7 +47,7 @@ Note, that if hints are enabled, the partial ingot will come out instead of the 
 
 All materials can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
-**materials:**
+**materials/Materials:**
 * IRON_INGOT: SCRAP_METAL
 * COAL: NONE
 * GRAVEL: TINCOPPER
@@ -79,29 +79,34 @@ For each specific recipe, the following configurations can be set for both tools
 **smelttime/SmeltTime:** This option determines the window of time in which players can smelt the recipe correctly. The window starts after a number of minutes determined by the smelttime variable and lasts for smelttime/2 minutes afterward rounded down. If this is a bit confusing, hopefully, this example helps. If you set smelttime to 6, the window of time to properly smelt the recipe is after 6 minutes but before 9 minutes have passed. Remember, time can be monitored with a clock! Just right click the forge.
 
 
-**ingredients:** This lists the items necessary to create this recipe. The Material and amount are separated by a "/".
+**ingredients/Ingredients:** This lists the items necessary to create this recipe. The Material and amount are separated by a "/".
 * IRON_INGOT/3 - This means the player must add 3 IRON_INGOTS to the forge
 * COAL/2 - Along with the 3 IRON_INGOTS, the player must also add 2 COAL.
 * DRAGONS_BREATH/1 - Finally, 1 DRAGONS_BREATH must be added. 
 
 
-**attributes:** The attributes of tools and weapons are combined in version 1.3 of the config and separated in all following versions. So for tool attributes set the attributes under the ToolAttributes section and for armor use the ArmorAttributes section.
-**durabilitymultiplier/DurabilityMultiplier:** This option allows you to change the durability of an item. Base durability given by the baseitem is 1.0. Which means that if you have a new recipe with IRON_INGOT baseitem and durability 1.0, the resulting armor and tools will have the same durability as their iron counterparts. If you increase the durability to 2.0 however, it'll double the durability of the item. If you set it to 0.5, it'll half the durability of the resultant items. NOTE: This does not change the vanilla durability. Instead, it'll take away more or less durability depending on the multiplier. An item with half durability will simply take double durability damage.
-**magicresistance/MagicResistance:** This option is currently unavailable or at least, won't work. It works with my other plugin Magic Words which will be available in the future, but not at the time of writing this wiki. Once enabled, however, it'll reduce the potency of all magic effect applied to the user by 1 level. Or, if set negative, it'll increase the potency of all magic applied by 1 level.
-* **maxhealth:** This Attribute accepts only Integer values from -10 to +10. Each point represents half a heart.
-* **attackdamage:** This Attribute accepts any numbers from -10.0 to +10.0. Each point represents one base damage.
-* **movementspeed:** This Attribute accepts any values from -0.1 to +10.0. Base speed is 0.1 for all players. A value of 0.01 for this Attribute increases speed by 10%.
-* **knockbackresistance:** This attribute accepts any values from 0.0 to 1.0. Base player knockback resistance is 0. a value of 0.5 increase chance to resist knockback by 50%.
-* **armor:** This attribute accepts only Integer values from -100 to +100. Each point represents 1 base armor.
-* **armortoughness:** This Attribute accepts only Integer values from -100 to +100. Each point increases toughness by 1.
-* **attackspeed:** This attribute accepts any value from -4.0 to + 10.0. Base player attack speed is 4.0. All weapons and tools actually decrease attack speed. For example, a basic iron sword would have a value of -2.4 resulting in an attack speed of 1.6. (4.0 - 2.4 = 1.6)
+**attributes/ToolAbilities-ArmorAbilities:** The attributes of tools and weapons are combined in version 1.3 of the config and separated in all following versions. So for tool attributes set the attributes under the ToolAttributes section and for armor use the ArmorAttributes section.
+* **durabilitymultiplier/DurabilityMultiplier:** This option allows you to change the durability of an item. Base durability given by the baseitem is 1.0. Which means that if you have a new recipe with IRON_INGOT baseitem and durability 1.0, the resulting armor and tools will have the same durability as their iron counterparts. If you increase the durability to 2.0 however, it'll double the durability of the item. If you set it to 0.5, it'll half the durability of the resultant items. NOTE: This does not change the vanilla durability. Instead, it'll take away more or less durability depending on the multiplier. An item with half durability will simply take double durability damage.
+* **magicresistance/MagicResistance:** This option is currently unavailable or at least, won't work. It works with my other plugin Magic Words which will be available in the future, but not at the time of writing this wiki. Once enabled, however, it'll reduce the potency of all magic effect applied to the user by 1 level. Or, if set negative, it'll increase the potency of all magic applied by 1 level.
+* **maxhealth/MaxHealth:** This Attribute accepts only Integer values from -10 to +10. Each point represents half a heart.
+* **attackdamage/AttackDamage:** This Attribute accepts any numbers from -10.0 to +10.0. Each point represents one base damage.
+* **movementspeed/MovementSpeed:** This Attribute accepts any values from -0.1 to +10.0. Base speed is 0.1 for all players. A value of 0.01 for this Attribute increases speed by 10%.
+* **knockbackresistance/KnockbackResistance:** This attribute accepts any values from 0.0 to 1.0. Base player knockback resistance is 0. a value of 0.5 increase chance to resist knockback by 50%.
+* **armor/Armor:** This attribute accepts only Integer values from -100 to +100. Each point represents 1 base armor.
+* **armortoughness/ArmorToughness:** This Attribute accepts only Integer values from -100 to +100. Each point increases toughness by 1.
+* **attackspeed/AttackSpeed:** This attribute accepts any value from -4.0 to + 10.0. Base player attack speed is 4.0. All weapons and tools actually decrease attack speed. For example, a basic iron sword would have a value of -2.4 resulting in an attack speed of 1.6. (4.0 - 2.4 = 1.6)
 
 
-**items:** Here you can configure the different types of items each recipe can be made into. It is very likely that in the future this section will be replaced with a better system. All values here accept **true**or **false**.
+**slots/Items:** Here you can configure the different types of items each recipe can be made into. It is very likely that in the future this section will be replaced with a better system. All values here accept **true**or **false**.
 * **helmet:** This slot enables the ingots to be made into helmets.
-* **chestplate:**  This slot enables the ingots to be made into chestplates.
-* **leggings:** This slot enables the ingots to be made into leggings.
-* **boots:** This slot enables the ingots to be made into boots.
-* **mainhand:** This slot enables the ingots to be made into weapons and tools.
-* **offhand:** This slot enables the ingots to be made into shields. Only applies to IRON_INGOT base items.
+* **chestplate/Chestplate:**  This slot enables the alloy to be made into chestplates.
+* **leggings/Leggings:** This slot enables the alloy to be made into leggings.
+* **boots/Boots:** This slot enables the alloy to be made into boots.
+* **mainhand: (Config 1.3)** This slot enables the alloy to be made into weapons and tools.
+* **offhand: (Config 1.3)** This slot enables the alloy to be made into shields. Only applies to IRON_INGOT base items.
+* **Sword:** This slot enables the alloy to be made into swords.
+* **Axe:** This slot enables the alloy to be made into axes.
+* **Pickaxe:** This slot enables the alloy to be made into pickaxes.
+* **Shovel:** This slot enables the alloy to be made into shovels.
+* **Hoe:** This slot enables the alloy to be made into hoes.
 
