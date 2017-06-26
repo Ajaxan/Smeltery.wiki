@@ -66,20 +66,17 @@ All materials can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bu
 
 ***
 
-### RECIPE OPTIONS
-For each specific recipe, the following configurations can be set. Make sure to pay special attention to some of the requirements for many Attribute options. They aren't super straight forward, but you can blame Jeb for that not me. I merely adopted attributes, they were created by Mojang.
+### ALLOY OPTIONS
+For each specific recipe, the following configurations can be set for both tools and armor. Make sure to pay special attention to some of the requirements for many Attribute options. They aren't super straight forward, but you can blame Jeb for that not me. I merely adopted attributes, they were created by Mojang.
 
-**name:** This is the name that will appear on the ingots, armor, and weapons.
+**name/Name:** This is the name that will appear on the ingots, armor, and weapons.
 
-**tag:** Each item must have a unique tag. Their names can be the same but every item's tag must be different. It'll never be seen by anyone but this is used by the plugin to differentiate between items. 
+**tag/Tag:** Each item must have a unique tag. Their names can be the same but every item's tag must be different. It'll never be seen by anyone but this is used by the plugin to differentiate between items. 
 
-**baseitem:** The base item determines three main things. The resulting ingot, the resulting partial ingot, and the resulting final armor look and base stats. There are only three possible bases at the moment as well: IRON_INGOT, GOLD_INGOT, and DIAMOND. So for example, a GOLD_INGOT based armor will have scrap gold partial ingots, gold looking ingots, and gold looking armor. The names and attributes may be different but the armor will look like gold. All materials can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+**baseitem/BaseItem:** The base item determines three main things. The resulting ingot, the resulting partial ingot, and the resulting final armor look and base stats. There are only three possible bases at the moment as well: IRON_INGOT, GOLD_INGOT, and DIAMOND. So for example, a GOLD_INGOT based armor will have scrap gold partial ingots, gold looking ingots, and gold looking armor. The names and attributes may be different but the armor will look like gold. All materials can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
-**durabilitymultiplier:** This option allows you to change the durability of an item. Base durability given by the baseitem is 1.0. Which means that if you have a new recipe with IRON_INGOT baseitem and durability 1.0, the resulting armor and tools will have the same durability as their iron counterparts. If you increase the durability to 2.0 however, it'll double the durability of the item. If you set it to 0.5, it'll half the durability of the resultant items.
 
-**magicresistance:** This option is currently unavailable or at least, won't work. It works with my other plugin Magic Words which will be available in the future, but not at the time of writing this wiki. Once enabled, however, it'll reduce the potency of all magic effect applied to the user by 1 level. Or, if set negative, it'll increase the potency of all magic applied by 1 level.
-
-**smelttime:**	This option determines the window of time in which players can smelt the recipe correctly. The window starts after a number of minutes determined by the smelttime variable and lasts for smelttime/2 minutes afterward rounded down. If this is a bit confusing, hopefully, this example helps. If you set smelttime to 6, the window of time to properly smelt the recipe is after 6 minutes but before 9 minutes have passed. Remember, time can be monitored with a clock! Just right click the forge.
+**smelttime/SmeltTime:** This option determines the window of time in which players can smelt the recipe correctly. The window starts after a number of minutes determined by the smelttime variable and lasts for smelttime/2 minutes afterward rounded down. If this is a bit confusing, hopefully, this example helps. If you set smelttime to 6, the window of time to properly smelt the recipe is after 6 minutes but before 9 minutes have passed. Remember, time can be monitored with a clock! Just right click the forge.
 
 
 **ingredients:** This lists the items necessary to create this recipe. The Material and amount are separated by a "/".
@@ -88,7 +85,9 @@ For each specific recipe, the following configurations can be set. Make sure to 
 * DRAGONS_BREATH/1 - Finally, 1 DRAGONS_BREATH must be added. 
 
 
-**attributes:** Here are where the attributes of the new alloy can be determined. Pay close attention to descriptions!
+**attributes:** The attributes of tools and weapons are combined in version 1.3 of the config and separated in all following versions. So for tool attributes set the attributes under the ToolAttributes section and for armor use the ArmorAttributes section.
+**durabilitymultiplier/DurabilityMultiplier:** This option allows you to change the durability of an item. Base durability given by the baseitem is 1.0. Which means that if you have a new recipe with IRON_INGOT baseitem and durability 1.0, the resulting armor and tools will have the same durability as their iron counterparts. If you increase the durability to 2.0 however, it'll double the durability of the item. If you set it to 0.5, it'll half the durability of the resultant items. NOTE: This does not change the vanilla durability. Instead, it'll take away more or less durability depending on the multiplier. An item with half durability will simply take double durability damage.
+**magicresistance/MagicResistance:** This option is currently unavailable or at least, won't work. It works with my other plugin Magic Words which will be available in the future, but not at the time of writing this wiki. Once enabled, however, it'll reduce the potency of all magic effect applied to the user by 1 level. Or, if set negative, it'll increase the potency of all magic applied by 1 level.
 * **maxhealth:** This Attribute accepts only Integer values from -10 to +10. Each point represents half a heart.
 * **attackdamage:** This Attribute accepts any numbers from -10.0 to +10.0. Each point represents one base damage.
 * **movementspeed:** This Attribute accepts any values from -0.1 to +10.0. Base speed is 0.1 for all players. A value of 0.01 for this Attribute increases speed by 10%.
