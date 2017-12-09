@@ -78,6 +78,10 @@ For each specific recipe, the following configurations can be set for both tools
 
 **smelttime/SmeltTime:** This option determines the window of time in which players can smelt the recipe correctly. The window starts after a number of minutes determined by the smelttime variable and lasts for smelttime/2 minutes afterward rounded down. If this is a bit confusing, hopefully, this example helps. If you set smelttime to 6, the window of time to properly smelt the recipe is after 6 minutes but before 9 minutes have passed. Remember, time can be monitored with a clock! Just right click the forge.
 
+**Permission(1.4 only):** This option attaches a specific permission to the recipe. Only players with the permission can craft the material. If there is no permission set, then the recipe will be craftable by everyone.
+
+**Fail Chance (1.4 only!):** This option adds a 0% - 100% chance for the recipe to fail upon creation and turn to dust. 
+
 
 **ingredients/Ingredients:** This lists the items necessary to create this recipe. The Material and amount are separated by a "/".
 * IRON_INGOT/3 - This means the player must add 3 IRON_INGOTS to the forge
